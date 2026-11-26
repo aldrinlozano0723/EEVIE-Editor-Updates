@@ -1,6 +1,6 @@
 {
- "version": "0.1.1",
- "code": 101,
- "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.1/EEVIE_Editor_0.1.1.apk",
- "notes": "Bago: Itsura — Dark / Light / Sundan ang phone (nasa ibaba ng Home)."
+ "version": "0.1.2",
+ "code": 102,
+ "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.2/EEVIE_Editor_0.1.2.apk",
+ "notes": "Bago: drag ng timeline kahit nagpe-play; border para palakihin ang timeline o video; Music, Transition (◆) at Kulay (preset, slider, I-match)."
 }
