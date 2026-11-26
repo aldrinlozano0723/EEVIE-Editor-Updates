@@ -1,6 +1,6 @@
 {
- "version": "0.1.0",
- "code": 100,
- "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.0/EEVIE_Editor_0.1.0.apk",
- "notes": "Unang bersyon: import mula sa Gallery, Hatiin / Putol ← / Putol → / Burahin / Mute, Text, Export MP4 sa Gallery, auto-update."
+ "version": "0.1.1",
+ "code": 101,
+ "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.1/EEVIE_Editor_0.1.1.apk",
+ "notes": "Bago: Itsura — Dark / Light / Sundan ang phone (nasa ibaba ng Home)."
 }
