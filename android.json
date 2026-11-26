@@ -1,6 +1,6 @@
 {
- "version": "0.1.3",
- "code": 103,
- "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.3/EEVIE_Editor_0.1.3.apk",
- "notes": "Bago: lakihan/liitan ang text sa preview mismo — kurutin ng 2 daliri, o i-hold at hilahin ang bilog sa kanto."
+ "version": "0.1.4",
+ "code": 104,
+ "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.4/EEVIE_Editor_0.1.4.apk",
+ "notes": "Bago: i-double tap ang text sa video para palitan agad ang sulat (kusang lalabas ang keyboard; Enter = tapos)."
 }
