@@ -1,6 +1,6 @@
 {
- "version": "0.1.4",
- "code": 104,
- "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.4/EEVIE_Editor_0.1.4.apk",
- "notes": "Bago: i-double tap ang text sa video para palitan agad ang sulat (kusang lalabas ang keyboard; Enter = tapos)."
+ "version": "0.1.5",
+ "code": 105,
+ "url": "https://github.com/aldrinlozano0723/EEVIE-Editor-Updates/releases/download/android-v0.1.5/EEVIE_Editor_0.1.5.apk",
+ "notes": "Bago: Export settings — MP4 o MP3 (tunog lang), H.264/H.265, 720p hanggang 4K, kalidad, FPS, lakas ng tunog, tantiyang laki."
 }
